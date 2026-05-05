@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+.btn {
+    border: none;
+    padding: 8px 14px;
+    margin-left: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Buttons */
+.primary {
+    background: #2563eb;
+    color: white;
+}
+
+.primary:hover {
+    background: #1d4ed8;
+}
+
+.warning {
+    background: #f59e0b;
+    color: white;
+}
+
+.warning:hover {
+    background: #d97706;
+}
+
+.success {
+    background: #10b981;
+    color: white;
+}
+
+.success:hover {
+    background: #059669;
+}
+
+.dark-btn {
+    background: #1e293b;
+    color: white;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    background: #020617;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: #94a3b8;
+    cursor: pointer;
+}
+
+.tabs .active {
+    background: #2563eb;
+    color: white;
+}
+
+/* Layout */
+.main {
+    display: flex;
+    height: calc(100vh - 90px);
+}
+
+.editor {
+    width: 50%;
+}
+
+.preview {
+    flex: 1;
+}
+
+#resizer {
+    width: 6px;
+    background: #1e293b;
+    cursor: col-resize;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: white;
+}
+
+/* Light mode */
+body.light {
+    background: #f1f5f9;
+    color: black;
+}

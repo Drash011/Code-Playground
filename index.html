@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Code Playground</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Monaco -->
+    <script src="https://unpkg.com/monaco-editor@latest/min/vs/loader.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dark">
+
+    <div class="navbar">
+        <h2><i class="fa fa-code"></i> Frontend Playground</h2>
+
+        <div class="actions">
+            <button onclick="downloadProject()" class="btn primary">
+                <i class="fa fa-download"></i> Download
+            </button>
+
+            <button onclick="formatCode()" class="btn success">
+                <i class="fa fa-wand-magic"></i> Format
+            </button>
+
+            <button onclick="resetTab()" class="btn warning">
+                <i class="fa fa-rotate"></i> Reset
+            </button>
+
+            <button onclick="toggleTheme()" class="btn dark-btn">
+                <i class="fa fa-moon"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="tabs">
+        <button onclick="switchTab('html')" class="active">HTML</button>
+        <button onclick="switchTab('css')">CSS</button>
+    </div>
+
+    <div class="main">
+        <div class="editor" id="editor"></div>
+        <div id="resizer"></div>
+
+        <div class="preview">
+            <iframe id="output"></iframe>
+        </div>
+    </div>
+
+    <!-- JSZip -->
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
